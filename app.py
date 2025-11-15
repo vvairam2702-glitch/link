@@ -7,6 +7,13 @@ import json
 
 app = Flask(__name__)
 app.secret_key = 'your_secret_key_here'  # Change this in production
+import os
+# Returns the value if the key exists, otherwise returns None
+api_key = os.environ.get("API_SECRET_KEY")
+
+# You can also specify a default value if the key is missing
+database_url = os.environ.get("DATABASE_URL", "sqlite:///site.db")
+
 
 # File-based storage for URLs and files (Netlify suitable)
 DATA_FILE = 'data.json'
@@ -158,3 +165,4 @@ def access_short_code(short_code):
 
 if __name__ == '__main__':
     app.run(debug=True)
+
