@@ -1,0 +1,7 @@
+- [x] Add file input field to the form in index.html
+- [x] Make URL input optional by removing 'required' attribute
+- [x] Update form labels to indicate URL or file upload option
+- [x] Add JavaScript validation to ensure either URL or file is provided before submission
+- [x] Test the form submission with file upload (assuming backend handles it)
+- [x] Fix data persistence issue by saving data to file after shortening URLs and tracking clicks
+- [x] Migrate from file-based storage to MySQL database for better scalability and persistence
